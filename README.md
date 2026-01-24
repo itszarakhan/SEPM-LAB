@@ -1,4 +1,5 @@
 # SEPM-LAB
+SEPM Lab experiments and documentation repository.
 
 This repository contains all the laboratory work for the **Software Engineering Project Management (SEPM) Lab**, created as part of the academic curriculum.  
 It includes practical experiments, documentation, and case studies based on standard software engineering and project management methodologies.
